@@ -9,7 +9,7 @@ export const options = {
   ],
   thresholds: {
     http_req_failed: ['rate<0.01'],    // under 1% errors
-    http_req_duration: ['p(95)<0.1'],  // 95% of requests under 300 ms
+    http_req_duration: ['p(95)<300'],  // 95% of requests under 300 ms
   },
 };
 
