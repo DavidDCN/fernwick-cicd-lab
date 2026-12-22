@@ -501,6 +501,7 @@ setInterval(() => {
 **A:** On your machine, only when you run them, one command each. On GitHub, the three jobs start together and finish at different times, each with its own log. They are independent programs that know nothing about each other.
 
 **Q: Is `.k6.js` or `.artillery.yml` a special extension?**
+[![CI](https://github.com/DavidDCN/fernwick-cicd-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/DavidDCN/fernwick-cicd-lab/actions/workflows/ci.yml)
 **A:** No. That is only a naming habit. k6 needs a JavaScript file with the right contents, and Artillery needs a YAML file with the right contents.
 
 **Q: Why do k6 and Artillery need the site running first, but Playwright does not?**
