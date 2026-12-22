@@ -61,5 +61,3 @@ app.post('/api/checkout', (req, res) => {
 
 const port = process.env.PORT || 3000;
 app.listen(port, () => console.log(`Fernwick running on http://localhost:${port}`));
-
-}
