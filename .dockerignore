@@ -1,0 +1,7 @@
+node_modules
+.git
+.github
+tests
+load
+playwright-report
+test-results
